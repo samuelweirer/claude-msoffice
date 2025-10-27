@@ -1,0 +1,36 @@
+{
+  "name": "microsoft365-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP Server for Microsoft 365 integration (Outlook Email, Calendar, and To Do)",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "microsoft365-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "dev": "node --loader ts-node/esm src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "microsoft365",
+    "outlook",
+    "todo",
+    "calendar"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "@azure/identity": "^4.0.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2",
+    "ts-node": "^10.9.2"
+  }
+}
